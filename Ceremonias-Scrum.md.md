@@ -42,6 +42,8 @@ En esta sección se registran los avances del equipo
 
  Asignación de tareas por Kamban 
 
+## **Daily Scrum**
+
 
 | Fecha       | Integrante | Acción realizada | Observaciones |
 |------------|------------|-----------------|---------------|
@@ -49,12 +51,12 @@ En esta sección se registran los avances del equipo
 | 09/09/2025 a 15/09/2025 |Todo el equipo|Lectura del material para sprimt 1|  Ninguna |
 | 15/09/2025 |Astrada kevin| Actualización de tareas por kanban| Ninguna |
 | 16/09/2025 |Astrada Kevin| Consulta sobre el modelo que prefiere el equipo para la página | Ninguna |
-| 16/09/2025 |Astrada Kevin|            | Ninguna |
-| 16/09/2025 |Astrada Matias| exploración del sitio, inicio de la creación del CV | Ninguna |
-| 18/09/2025 |Rodriguez Matias| exploración del sitio, inicio de la creación del CV | Ninguna |
-| 18/09/2025 |Fernandez Dolores| exploración del sitio, inicio de la creación del CV | Ninguna |
-| 18/09/2025 |Fernandez Franco| exploración del sitio, inicio de la creación del CV | Ninguna |
-| 18/09/2025 |Geriglio Alejandro| exploración del sitio, inicio de la creación del CV | Ninguna |
+| 16/09/2025 |Astrada Kevin| inicio de la creación del CV  | Ninguna |
+| 16/09/2025 |Astrada Matias| inicio de la creación del CV | Ninguna |
+| 18/09/2025 |Rodriguez Matias| inicio de la creación del CV | Ninguna |
+| 18/09/2025 |Fernandez Dolores| inicio de la creación del CV | Ninguna |
+| 18/09/2025 |Fernandez Franco| inicio de la creación del CV | Ninguna |
+| 18/09/2025 |Geriglio Alejandro| inicio de la creación del CV | Ninguna |
 
 
 ## **Sprint Review**

@@ -40,7 +40,7 @@ En esta sección se registran los avances del equipo
 
  Scrum Master para Sprint 1 Kevin Astrada
 
- Asignación de tareas por Kamban 
+ Asignación de tareas por Kanban 
 
 ## **Daily Scrum**
 
@@ -71,6 +71,45 @@ En esta sección se registran los avances del equipo
 
 **Conclusiones:**
 
+
+# Sprint 2
+
+## **Planning**
+
+**Fecha**:25/09/25 y 26/09/25
+
+**Participantes**: Todo el equipo
+
+**Objetivos** : Definir el Scrum Master, Análisis de consigna y distribución de tareas.
+
+ Scrum Master para Sprint 2 Matias Astrada
+
+ Asignación de tareas por Kanban
+
+## **Daily Scrum**
+
+
+| Fecha       | Integrante | Acción realizada | Observaciones |
+|------------|------------|-----------------|---------------|
+| 25/09/2025 |Matias Astrada|Designa las tareas por kanban|  Ninguna |
+| 00/09/2025 |           |                 |                       |
+| 00/09/2025 |           |                 |                       |
+| 00/09/2025 |           |                 |                       |
+| 00/09/2025 |           |                 |                       |
+
+
+## **Sprint Review**
+
+**Observaciones del equipo:**
+
+**Devolución de los docentes:**
+
+## **Sprint Retrospective**
+**Fecha:**
+
+**Participantes:**
+
+**Conclusiones:**
 
 
 

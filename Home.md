@@ -10,3 +10,4 @@ Somos CreatiSolutions, un equipo de desarrolladores web apasionados por la tecno
 - [Tecnologías y Herramientas](./Tecnologias-Herramientas.md)
 - [Instalación y Uso](./Instalacion-Uso.md)
 - [Equipo de Trabajo](./Equipo.md)
+- [Conocimientos del equipo](./Conocimientos del equipo.md)

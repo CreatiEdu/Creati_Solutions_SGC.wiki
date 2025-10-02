@@ -62,14 +62,14 @@ En esta sección se registran los avances del equipo
 ## **Sprint Review**
 **Observaciones del equipo:** Se dialogo sobre  los resultados obtenidos y las dificultades, se realizan las ultimas actualizaciones en la wiki.
 
-**Devolución de los docentes:**
+**Devolución de los docentes:** Se solicitan la correccion de la tipografia, unificar criterios, Configurar URL amigables desde ajustes, modificacion del link de integrantes y verificar que los mensajes esten en español. 
 
 ## **Sprint Retrospective**
-**Fecha:**
+**Fecha:**29 septiembre 2025
 
-**Participantes:**
+**Participantes:** 
 
-**Conclusiones:**
+**Conclusiones:**Se dialoga via Whatsapp sobre las correcciones solicitadas. Se continua con el Sprint 2. 
 
 
 # Sprint 2

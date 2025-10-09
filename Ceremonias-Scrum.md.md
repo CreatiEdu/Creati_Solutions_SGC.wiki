@@ -93,10 +93,18 @@ En esta sección se registran los avances del equipo
 |------------|------------|-----------------|---------------|
 | 25/09/2025 |Matias Astrada|Designa las tareas por kanban|  Ninguna |
 | 00/09/2025 |           |                 |                       |
+| 27/09/2025 |Matias Astrada | Creación y Realización de una experiencia en el Blog| Desarrollo del sitio web para el Colegio San José|
 | 00/09/2025 |           |                 |                       |
-| 00/09/2025 |           |                 |                       |
-| 00/09/2025 |           |                 |                       |
-
+| 30/09/2025 |Dolores F, Franco F| Se consulta al equipo sobre los servicios a incorporar| Se acuerda: Landingpage - Optimizacion seo y rendimiento web - Sitios institucionales - Tienda online|
+| 30/09/2025 |Alejandro Gariglio |Realización de una experiencia en el Blog |Participación en proyectos de servicio digital|
+| 01/10/2025 |Dolores Fernandez|Realización de una experiencia en el Blog |De la teoría a la práctica: nuestro primer sistema con roles de usuario|
+| 02/10/2025 |Todo el Equipo |Se realiza una video llamada para aclarar dudas y dialogar sobre las tareas faltantes |                       |
+| 03/10/2025 |Dolores Fernandez|Se realizan las correciones solicitadas y se agregan prodúctos a la tienda|Landingpage y Tienda online|
+| 03/10/2025 |Alejandro Gariglio|Se agrega prodúcto a la tienda| Sitios institucionales |
+| 03/10/2025 |Franco Fernandez|Se realizan las correciones solicitadas y se agrega un prodúcto a la tienda| Optimizacion seo y rendimiento web |
+| 00/10/2025 |           |                 |                       |
+| 00/10/2025 |           |                 |                       |
+| 00/10/2025 |           |                 |                       |
 
 ## **Sprint Review**
 

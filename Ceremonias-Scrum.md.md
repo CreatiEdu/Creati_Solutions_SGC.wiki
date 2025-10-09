@@ -65,11 +65,11 @@ En esta sección se registran los avances del equipo
 **Devolución de los docentes:** Se solicitan la correccion de la tipografia, unificar criterios, Configurar URL amigables desde ajustes, modificacion del link de integrantes y verificar que los mensajes esten en español. 
 
 ## **Sprint Retrospective**
-**Fecha:**29 septiembre 2025
+**Fecha:** 29 septiembre 2025
 
 **Participantes:** 
 
-**Conclusiones:**Se dialoga via Whatsapp sobre las correcciones solicitadas. Se continua con el Sprint 2. 
+**Conclusiones:** Se dialoga via Whatsapp sobre las correcciones solicitadas. Se continua con el Sprint 2. 
 
 
 # Sprint 2
@@ -92,7 +92,8 @@ En esta sección se registran los avances del equipo
 | Fecha       | Integrante | Acción realizada | Observaciones |
 |------------|------------|-----------------|---------------|
 | 25/09/2025 |Matias Astrada|Designa las tareas por kanban|  Ninguna |
-| 00/09/2025 |           |                 |                       |
+| 25/09/2025 |Matias Astrada| Crea una entrada para la documentación de las tecnologías conocidas por el grupo en la Wiki|                       |
+| 25/09/2025 a 03/10/2025 |Todo el equipoa| Se registra las tecnologías conocidas por cada miembro en la Wiki|                       |
 | 27/09/2025 |Matias Astrada | Creación y Realización de una experiencia en el Blog| Desarrollo del sitio web para el Colegio San José|
 | 29/09/2025 |Kevin y Matias Astrada|Se instala y configura WooCommerce |                       |
 | 30/09/2025 |Dolores F, Franco F| Se consulta al equipo sobre los servicios a incorporar| Se acuerda: Landingpage - Optimizacion seo y rendimiento web - Sitios institucionales - Tienda online|
@@ -103,12 +104,12 @@ En esta sección se registran los avances del equipo
 | 03/10/2025 |Alejandro Gariglio|Se agrega prodúcto a la tienda| Sitios institucionales |
 | 03/10/2025 |Franco Fernandez|Se realizan las correciones solicitadas y se agrega un prodúcto a la tienda| Optimizacion seo y rendimiento web |
 | 00/10/2025 |Kevin Astrada|Se crea el menu tecnologias y se agrega tres páginas con definición, usos principales y ejemplo breve|                       |
-| 08/10/2025 |Martias Rodriguez y Franco Fernandez|se crea y asignar a una etiqueta a cada entrada del blog|                |
-| 08/10/2025 |Martias Rodriguez | se agrega dos páginas de tecnologías con definición, usos principales y ejemplo breve| MySQL y Broostrap|
+| 08/10/2025 |Martias Rodriguez y Franco Fernandez|Se crea y asigna a una etiqueta a cada entrada del blog|                |
+| 08/10/2025 |Martias Rodriguez | Se agrega dos páginas de tecnologías con definición, usos principales y ejemplo breve| MySQL y Broostrap|
 
 ## **Sprint Review**
 
-**Observaciones del equipo:**
+**Observaciones del equipo:** Se dialogo sobre  los resultados obtenidos y las dificultades, se realizan las ultimas actualizaciones en la wiki.
 
 **Devolución de los docentes:**
 

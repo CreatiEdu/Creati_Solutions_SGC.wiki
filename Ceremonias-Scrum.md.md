@@ -94,7 +94,7 @@ En esta sección se registran los avances del equipo
 | 25/09/2025 |Matias Astrada|Designa las tareas por kanban|  Ninguna |
 | 00/09/2025 |           |                 |                       |
 | 27/09/2025 |Matias Astrada | Creación y Realización de una experiencia en el Blog| Desarrollo del sitio web para el Colegio San José|
-| 00/09/2025 |           |                 |                       |
+| 29/09/2025 |Kevin y Matias Astrada|Se instala y configura WooCommerce |                       |
 | 30/09/2025 |Dolores F, Franco F| Se consulta al equipo sobre los servicios a incorporar| Se acuerda: Landingpage - Optimizacion seo y rendimiento web - Sitios institucionales - Tienda online|
 | 30/09/2025 |Alejandro Gariglio |Realización de una experiencia en el Blog |Participación en proyectos de servicio digital|
 | 01/10/2025 |Dolores Fernandez|Realización de una experiencia en el Blog |De la teoría a la práctica: nuestro primer sistema con roles de usuario|
@@ -102,9 +102,9 @@ En esta sección se registran los avances del equipo
 | 03/10/2025 |Dolores Fernandez|Se realizan las correciones solicitadas y se agregan prodúctos a la tienda|Landingpage y Tienda online|
 | 03/10/2025 |Alejandro Gariglio|Se agrega prodúcto a la tienda| Sitios institucionales |
 | 03/10/2025 |Franco Fernandez|Se realizan las correciones solicitadas y se agrega un prodúcto a la tienda| Optimizacion seo y rendimiento web |
-| 00/10/2025 |           |                 |                       |
-| 00/10/2025 |           |                 |                       |
-| 00/10/2025 |           |                 |                       |
+| 00/10/2025 |Kevin Astrada|Se crea el menu tecnologias y se agrega tres páginas con definición, usos principales y ejemplo breve|                       |
+| 08/10/2025 |Martias Rodriguez y Franco Fernandez|se crea y asignar a una etiqueta a cada entrada del blog|                |
+| 08/10/2025 |Martias Rodriguez | se agrega dos páginas de tecnologías con definición, usos principales y ejemplo breve| MySQL y Broostrap|
 
 ## **Sprint Review**
 
